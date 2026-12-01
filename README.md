@@ -111,18 +111,7 @@ excludes future sessions marked `Not yet held`.
 7.  Read the **Read Me** worksheet for KPI definitions and operating
     notes.
 
-## Screenshots
 
-Add screenshots before publishing the repository:
-
--   `![Dashboard overview](screenshots/dashboard.png)`
--   `![Startup CRM](screenshots/startup-crm.png)`
--   `![Events Planner](screenshots/events-planner.png)`
--   `![Participant tracking](screenshots/participants.png)`
--   `![Management report](screenshots/management-report.png)`
-
-Create a `screenshots/` directory and replace these placeholders with
-your own workbook and presentation screenshots.
 
 ## Limitations
 
